@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Information Security</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #000000;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #080808;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #163b65;
+        }
+
+        header h2 {
+            color: #3399ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        nav a:hover {
+            color: #3399ff;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .home {
+            min-height: 420px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .home h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .blue {
+            color: #3399ff;
+        }
+
+        .home p {
+            color: #cccccc;
+            max-width: 650px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #1677d2;
+            color: white;
+            padding: 10px 22px;
+            margin-top: 22px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .button:hover {
+            background-color: #3399ff;
+        }
+
+        .section-title {
+            color: #3399ff;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background-color: #101010;
+            border: 1px solid #164b7a;
+            padding: 22px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .card h3 {
+            color: #3399ff;
+            margin-bottom: 8px;
+        }
+
+        .card p, .card li {
+            color: #cccccc;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background-color: #102b46;
+            border: 1px solid #1677d2;
+            padding: 8px 16px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #080808;
+            border-top: 1px solid #163b65;
+            color: #aaaaaa;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .home h1 {
+                font-size: 30px;
+            }
+
+            section {
+                padding: 45px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+
+        <h1>Hello, I'm <span class="blue">Your Name</span></h1>
+
+        <h2 class="blue">Information Security Student</h2>
+
+        <p>
+            I am a second-year BE Information Security student
+            at the National University of Sciences and Technology (NUST).
+            I am interested in cybersecurity, programming,
+            computer networks and information security.
+        </p>
+
+        <a href="#about" class="button">Explore My Portfolio</a>
+
+    </section>
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+            <p>
+                I am an undergraduate student pursuing a Bachelor
+                of Engineering in Information Security at NUST,
+                Military College of Signals, Rawalpindi.
+                Currently, I am in my third semester (second year).
+                I am developing my knowledge of programming,
+                data structures, cryptography and computer systems.
+                I enjoy learning new technologies and solving
+                technical problems. My goal is to strengthen
+                my technical skills and build a strong foundation
+                in cybersecurity and information security.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="card">
+            <h3>Bachelor of Engineering (BE)</h3>
+            <p>Field: Information Security</p>
+            <p>University: National University of Sciences and Technology</p>
+            <p>Campus: Military College of Signals, Rawalpindi</p>
+            <p>Year: Second Year</p>
+            <p>Semester: Third Semester</p>
+        </div>
+
+    </section>
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills">
+            <span class="skill">C++</span>
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Git & GitHub</span>
+            <span class="skill">Linux / Kali Linux</span>
+            <span class="skill">Cryptography</span>
+            <span class="skill">Data Structures</span>
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h2 class="section-title">Academic Projects</h2>
+
+        <div class="card">
+            <h3>1. Python Password Checker</h3>
+            <p>
+                A Python project that checks password strength
+                based on different password characteristics.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>2. ICT Lab Portfolio</h3>
+            <p>
+                An academic project involving computer
+                fundamentals, programming and web technologies.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>3. Cryptography Lab Exercises</h3>
+            <p>
+                Academic exercises involving encryption,
+                decryption and fundamental cryptographic concepts.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="card">
+            <p>Email: Your Email Address</p>
+            <p>GitHub: engrbushrahbhatti</p>
+            <p>LinkedIn: Add Your LinkedIn Profile</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio | BE Information Security</p>
+    </footer>
+
+</body>
+</html>
